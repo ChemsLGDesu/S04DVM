@@ -28,7 +28,7 @@ public class TimeExplosion : MonoBehaviour
         GetComponent<SpriteRenderer>().color = Color.green;
         Debug.Log("exploto");
 
-        Collider[] enemigos = Physics(transform.position, range);
+        Collider[] enemigos = (transform.position, range);
 
         foreach (Collider enemigo in enemigos)
         {
